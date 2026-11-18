@@ -7,17 +7,24 @@ class Bowling_Frame
 	private:
 		int score1_;
 		int score2_;
+		int score3_;
 		bool strike_;
 		bool spare_;
 		bool roll_one_;
 		bool roll_two_;
+		bool roll_three_;
 
 		int total_score_;
 		int frame_num_;
 		int frame_score_;
+		int bonus_;
 
 		Bowling_Frame * next_frame_;
 		Bowling_Frame * prev_frame_;
+
+		void add_bonus(int pins);
+		void apply_bonus(int pins, int roll_num);
+		void recalc_score();
 
 
 	public:
@@ -34,6 +41,7 @@ class Bowling_Frame
 		void score1(int score);
 		int score2();
 		void score2(int score);
+		int score3();
 		bool strike();
 		void strike(bool value);
 		bool spare();
