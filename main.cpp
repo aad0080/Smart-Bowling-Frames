@@ -31,7 +31,7 @@ int main(int argc, char * argv[])
 	if (argc < 2)
 	{
 		cout << "Error: need a command line argument for the number of players" << endl;
-		return 1;
+		return 0;
 	}
 
 	int num_players = atoi(argv[1]);
@@ -39,7 +39,7 @@ int main(int argc, char * argv[])
 	{
 		cout << "Error: number of players must be a positive integer." << endl;
 		cout << "Usage: " << argv[0] << " <num_players>" << endl;
-		return 1;
+		return 0;
 	}
 
 	cout << "Player count is: " << num_players << endl;
