@@ -30,17 +30,11 @@ int main(int argc, char * argv[])
 	//require exactly 1 command-line argument: number of players
 	if (argc < 2)
 	{
-		cout << "Error: need a command line argument for the number of players" << endl;
-		return 0;
-	}
-
-	int num_players = atoi(argv[1]);
-	if (num_players < 1)
-	{
-		cout << "Error: number of players must be a positive integer." << endl;
 		cout << "Usage: " << argv[0] << " <num_players>" << endl;
 		return 0;
 	}
+	
+	int num_players = atoi(argv[1]);
 
 	cout << "Player count is: " << num_players << endl;
 
